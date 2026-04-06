@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    ports:
+      - "${APP_PORT:-18008}:8000"
+    environment:
+      PYTHONUNBUFFERED: "1"
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///./digital_twin.db}
+      SECRET_KEY: ${SECRET_KEY:-dev-only-change-me}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-1440}
+    restart: unless-stopped

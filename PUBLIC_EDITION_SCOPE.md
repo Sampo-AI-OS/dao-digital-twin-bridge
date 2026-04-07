@@ -1,12 +1,12 @@
 # Public Edition Scope
 
-This folder contains the curated public-edition version of the Digital Twin IoT Bridge node that sits around DAO Hub inside the Sampo AI OS ecosystem.
+This folder contains the public repository version of the Digital Twin IoT Bridge node that sits around DAO Hub inside the Sampo AI OS ecosystem.
 
 This node is published separately because it gives DAO Hub a physical-world telemetry layer: digital twins, semantic mappings, anomaly detection, and synchronisation events that connect governance to real infrastructure state.
 
-## Included
+## Repository Focus
 
-This public edition intentionally includes:
+This repository includes:
 
 - a working FastAPI backend for digital twins, telemetry, anomalies, semantic mappings, and sync events
 - seeded sample twins and telemetry history for fast local evaluation
@@ -14,14 +14,9 @@ This public edition intentionally includes:
 - a small automated test suite for the public API surface
 - documentation that explains the node's role relative to DAO Hub
 
-## Intentionally Excluded
+## Repository Boundary
 
-This repository does not include:
-
-- the placeholder HTML template from the original snapshot
-- any deeper private orchestration logic beyond this node boundary
-- unpublished ecosystem planning, sales, or strategy artifacts
-- broader private implementation layers that would reveal disproportionate IP relative to portfolio value
+This repository focuses on the telemetry, semantic mapping, and anomaly-detection application surface rather than every surrounding platform component.
 
 ## Narrative Role
 

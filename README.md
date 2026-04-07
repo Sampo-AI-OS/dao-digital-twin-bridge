@@ -1,10 +1,10 @@
 # DAO Digital Twin Bridge
 
-DAO Digital Twin Bridge is a curated public-edition node from the Sampo AI OS ecosystem. It provides the telemetry-facing interoperability layer behind DAO Hub's digital-twin surfaces: asset twins, semantic mappings, state versioning, anomaly detection, and simulated synchronisation across platforms.
+DAO Digital Twin Bridge is a telemetry and interoperability node from the Sampo AI OS ecosystem. It provides the interoperability layer behind DAO Hub's digital-twin surfaces: asset twins, semantic mappings, state versioning, anomaly detection, and simulated synchronisation across platforms.
 
 This repository should be read as a standalone node around DAO Hub, not as the hub itself. DAO Hub remains the orchestration center. This node provides one concrete telemetry subsystem that the hub can point to for industrial state visibility and semantic asset coordination.
 
-See `PUBLIC_EDITION_SCOPE.md` for what is included here and what was intentionally left out.
+See `PUBLIC_EDITION_SCOPE.md` for repository scope and runtime notes.
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-service-009688)
@@ -12,7 +12,7 @@ See `PUBLIC_EDITION_SCOPE.md` for what is included here and what was intentional
 
 ## What This Node Does
 
-The public edition exposes five core capability groups:
+This repository exposes five core capability groups:
 
 1. Digital twin registry
    Create and inspect twins for industrial or infrastructure assets.
@@ -41,7 +41,7 @@ The public edition exposes five core capability groups:
 
 ## Architecture Overview
 
-The public edition is intentionally compact.
+The repository is intentionally compact.
 
 - `main.py` contains the API, models, seeding logic, anomaly detection, and semantic mapping pipeline
 - `tests/test_api.py` validates the public API surface against a local SQLite database
